@@ -189,13 +189,53 @@ An ML-powered phishing URL detection application using a machine-learning model 
 
 ---
 
-## `05 / GITHUB ACTIVITY`
+## `05 / WHAT I'M BUILDING`
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mehaelangomani&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area_color=58A6FF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph" />
+### ◈ AI & Intelligent Applications
 
-</div>
+Building AI-powered applications that transform content, simplify workflows, and make information more useful.
+
+**Focus:** AI · NLP · Automation · Intelligent Systems
+
+</td>
+
+<td width="50%" valign="top">
+
+### ◈ Algorithms & Optimization
+
+Exploring algorithmic approaches to real-world problems and comparing their efficiency, complexity, and performance.
+
+**Focus:** Greedy · Dynamic Programming · Backtracking · Optimization
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Data & Engineering
+
+Working with data processing, databases, feature engineering, and building systems that turn raw data into meaningful insights.
+
+**Focus:** Python · SQL · Data Science · Data Engineering
+
+</td>
+
+<td width="50%" valign="top">
+
+### ◈ Creative Development
+
+Experimenting with interactive interfaces, motion, visual experiences, and unconventional ways of presenting technology.
+
+**Focus:** React · TypeScript · UI/UX · Interactive Experiences
+
+</td>
+</tr>
+</table>
 
 ---
 
