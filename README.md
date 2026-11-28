@@ -11,10 +11,6 @@
 <img src="https://img.shields.io/badge/PORTFOLIO-Explore-FFFFFF?style=for-the-badge&logo=github&logoColor=black" />
 </a>
 
-<a href="https://github.com/mehaelangomani">
-<img src="https://img.shields.io/badge/GITHUB-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
 </div>
 
 ---
@@ -197,7 +193,7 @@ An ML-powered phishing URL detection application using a machine-learning model 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mehaelangomani&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mehaelangomani&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area_color=58A6FF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
@@ -207,15 +203,15 @@ An ML-powered phishing URL detection application using a machine-learning model 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mehaelangomani&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github" height="180" />
+<img src="https://github-readme-stats.vercel.app/api?username=mehaelangomani&show_icons=true&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github" height="180" alt="GitHub stats" />
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehaelangomani&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9" height="180" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehaelangomani&layout=compact&hide_border=true&theme=transparent&title_color=58A6FF&text_color=C9D1D9" height="180" alt="Top languages" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com?user=mehaelangomani&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+<img src="https://streak-stats.demolab.com?user=mehaelangomani&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak stats" />
 
 </div>
 
